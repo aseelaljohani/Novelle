@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="">
+  <title>Photographer Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Outfit:wght@300;400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <nav class="nav" aria-label="Main navigation">
+      <a href="#" class="nav-logo">JD</a>
+      <button class="nav-toggle" aria-expanded="false" aria-controls="nav-menu">
+        <span class="nav-toggle-bar"></span>
+        <span class="nav-toggle-bar"></span>
+        <span class="nav-toggle-bar"></span>
+      </button>
+      <ul class="nav-menu" id="nav-menu">
+        <li><a href="#about">About</a></li>
+        <li><a href="#portfolio">Portfolio</a></li>
+        <li><a href="#services">Services</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="hero">
+      <div class="hero-content">
+        <p class="hero-headline" data-config="hero.headline">Capturing Moments</p>
+        <h1 class="hero-name" data-config="hero.name">Jane Doe</h1>
+        <p class="hero-tagline" data-config="hero.tagline">Fine art & portrait photography that tells your story</p>
+        <a href="#portfolio" class="btn btn-primary" data-config="hero.ctaText">View My Work</a>
+      </div>
+      <div class="hero-gradient" aria-hidden="true"></div>
+    </section>
+
+    <section class="about" id="about">
+      <div class="container">
+        <div class="about-grid">
+          <div class="about-image-wrap">
+            <img 
+              src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=600&q=80" 
+              alt="Portrait of the photographer" 
+              class="about-image"
+              data-config="about.image"
+              width="600"
+              height="750"
+            >
+          </div>
+          <div class="about-content">
+            <h2 class="section-title">About Me</h2>
+            <p class="about-bio" data-config="about.bio">
+              With over a decade of experience, I specialize in creating timeless images that blend artistic vision with authentic storytelling. Based in the Pacific Northwest, I work with clients worldwide to capture life's most precious moments—from intimate weddings to editorial portraits.
+            </p>
+            <blockquote class="about-quote" data-config="about.highlightText">
+              Every photograph is a love letter to a moment that will never happen again.
+            </blockquote>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="portfolio" id="portfolio">
+      <div class="container">
+        <h2 class="section-title">Portfolio</h2>
+        <div class="portfolio-filters">
+          <button class="filter-btn active" data-filter="all">All</button>
+          <button class="filter-btn" data-filter="portraits">Portraits</button>
+          <button class="filter-btn" data-filter="weddings">Weddings</button>
+          <button class="filter-btn" data-filter="editorial">Editorial</button>
+        </div>
+        <div class="portfolio-grid">
+          <article class="portfolio-item" data-category="portraits">
+            <a href="#" class="portfolio-link">
+              <img src="https://images.unsplash.com/photo-1531746020798-e6953c6e8e04?w=600&q=80" alt="Portrait in golden light">
+            </a>
+          </article>
+          <article class="portfolio-item" data-category="weddings">
+            <a href="#" class="portfolio-link">
+              <img src="https://images.unsplash.com/photo-1519741497674-611481863552?w=600&q=80" alt="Wedding ceremony">
+            </a>
+          </article>
+          <article class="portfolio-item" data-category="editorial">
+            <a href="#" class="portfolio-link">
+              <img src="https://images.unsplash.com/photo-1509631179647-0177331693ae?w=600&q=80" alt="Editorial fashion">
+            </a>
+          </article>
+          <article class="portfolio-item" data-category="portraits">
+            <a href="#" class="portfolio-link">
+              <img src="https://images.unsplash.com/photo-1524504388940-b1c1722653e1?w=600&q=80" alt="Couple portrait">
+            </a>
+          </article>
+          <article class="portfolio-item" data-category="weddings">
+            <a href="#" class="portfolio-link">
+              <img src="https://images.unsplash.com/photo-1478146896981-b80fe463b330?w=600&q=80" alt="Reception details">
+            </a>
+          </article>
+          <article class="portfolio-item" data-category="editorial">
+            <a href="#" class="portfolio-link">
+              <img src="https://images.unsplash.com/photo-1522337360788-8b13dee7a37e?w=600&q=80" alt="Magazine cover">
+            </a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="services" id="services">
+      <div class="container">
+        <h2 class="section-title">Services</h2>
+        <div class="services-grid">
+          <article class="service-card">
+            <div class="service-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                <circle cx="12" cy="8" r="4"/>
+                <path d="M4 20c0-4 4-6 8-6s8 2 8 6"/>
+              </svg>
+            </div>
+            <h3 class="service-title">Portrait Sessions</h3>
+            <p class="service-desc">Personal and professional portraits that capture your authentic self. Ideal for headshots, family sessions, and milestone moments.</p>
+          </article>
+          <article class="service-card">
+            <div class="service-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                <path d="M4 4h16v16H4z"/>
+                <path d="M4 8h16M4 12h16M8 4v16"/>
+              </svg>
+            </div>
+            <h3 class="service-title">Wedding & Events</h3>
+            <p class="service-desc">Full-day coverage of your wedding with a blend of candid moments and beautifully directed shots. Every detail, every emotion preserved.</p>
+          </article>
+          <article class="service-card">
+            <div class="service-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                <rect x="3" y="3" width="18" height="18" rx="2"/>
+                <path d="M3 9h18M9 21V9"/>
+              </svg>
+            </div>
+            <h3 class="service-title">Editorial & Brand</h3>
+            <p class="service-desc">Commercial and editorial photography for brands, publications, and creative campaigns. Visual storytelling that elevates your brand.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="contact" id="contact">
+      <div class="container">
+        <h2 class="section-title">Contact</h2>
+        <p class="contact-tagline" data-config="contact.tagline">Let's create something beautiful together.</p>
+        <div class="contact-content">
+          <div class="contact-info">
+            <a href="mailto:hello@janedoe.com" class="contact-email" data-config="contact.email">hello@janedoe.com</a>
+            <div class="social-links" data-config="contact.socialLinks">
+              <a href="https://instagram.com" target="_blank" rel="noopener noreferrer" aria-label="Instagram">Instagram</a>
+              <a href="https://pinterest.com" target="_blank" rel="noopener noreferrer" aria-label="Pinterest">Pinterest</a>
+              <a href="https://behance.net" target="_blank" rel="noopener noreferrer" aria-label="Behance">Behance</a>
+            </div>
+          </div>
+          <form class="contact-form" name="contact" method="POST" data-netlify="true" netlify-honeypot="bot-field">
+            <p class="visually-hidden">
+              <label>Don't fill this out: <input name="bot-field"></label>
+            </p>
+            <label for="name" class="visually-hidden">Name</label>
+            <input type="text" id="name" name="name" placeholder="Your name" required>
+            <label for="email" class="visually-hidden">Email</label>
+            <input type="email" id="email" name="email" placeholder="Your email" required>
+            <label for="message" class="visually-hidden">Message</label>
+            <textarea id="message" name="message" placeholder="Tell me about your project" rows="4" required></textarea>
+            <button type="submit" class="btn btn-primary">Send Message</button>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>&copy; <span id="year"></span> <span id="footer-name">Jane Doe</span> Photography. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="js/config.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
